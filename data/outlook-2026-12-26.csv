@@ -1,0 +1,10 @@
+date_utc,city,state,window_start_utc,window_end_utc,heating_degree_hours_f,cooling_degree_hours_f,coldest_forecast_f,warmest_forecast_f,covered_hours,status,nws_forecast_url
+2026-12-26,Birmingham,AL,2026-12-26T13:00:04.660473+00:00,2026-12-29T13:00:04.660473+00:00,1512,0,28,55,72.0,complete,"https://api.weather.gov/gridpoints/BMX/59,84/forecast"
+2026-12-26,Columbus,OH,2026-12-26T13:00:04.660473+00:00,2026-12-29T13:00:04.660473+00:00,2018,0,28,47,72.0,complete,"https://api.weather.gov/gridpoints/ILN/85,81/forecast"
+2026-12-26,Dallas,TX,2026-12-26T13:00:04.660473+00:00,2026-12-29T13:00:04.660473+00:00,1072,33,37,68,72.0,complete,"https://api.weather.gov/gridpoints/FWD/89,104/forecast"
+2026-12-26,Huntsville,AL,2026-12-26T13:00:04.660473+00:00,2026-12-29T13:00:04.660473+00:00,1575,0,28,55,72.0,complete,"https://api.weather.gov/gridpoints/HUN/63,43/forecast"
+2026-12-26,Louisville,KY,2026-12-26T13:00:04.660473+00:00,2026-12-29T13:00:04.660473+00:00,1846,0,29,51,72.0,complete,"https://api.weather.gov/gridpoints/LMK/50,78/forecast"
+2026-12-26,Memphis,TN,2026-12-26T13:00:04.660473+00:00,2026-12-29T13:00:04.660473+00:00,1493,0,32,56,72.0,complete,"https://api.weather.gov/gridpoints/MEG/42,67/forecast"
+2026-12-26,Miami,FL,2026-12-26T13:00:04.660473+00:00,2026-12-29T13:00:04.660473+00:00,12,488,64,79,72.0,complete,"https://api.weather.gov/gridpoints/MFL/110,50/forecast"
+2026-12-26,Nashville,TN,2026-12-26T13:00:04.660473+00:00,2026-12-29T13:00:04.660473+00:00,1685,0,28,56,72.0,complete,"https://api.weather.gov/gridpoints/OHX/50,57/forecast"
+2026-12-26,Phoenix,AZ,2026-12-26T13:00:04.660473+00:00,2026-12-29T13:00:04.660473+00:00,804,180,40,73,72.0,complete,"https://api.weather.gov/gridpoints/PSR/159,58/forecast"
